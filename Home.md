@@ -1,0 +1,1 @@
+Send with Style is a Userscript for enabling text styles (such as colors, bold, italic etc.) for IRCCloud.
