@@ -1,14 +1,40 @@
+### What is SWS?
+SWS is short for Send with Style. It's a userscript for IRCCloud.
+
 ### How do I install SWS?
-Todo
+[Go to this page](https://github.com/dogancelik/irccloud-sws) and click "Click here to install" to install. You need Greasemonkey if you are using Firefox or Tampermonkey if you are using Chrome.
 
 ### How do I use SWS?
-Todo
+SWS basically has two modes: Normal Mode and Keyboard Mode.
+
+### What is "Normal Mode"?
+Normal mode is when you use codes (%C, %B, %I, etc.) to use SWS.
+
+* If you type `%C4Hello %C2World`, SWS will replace %C and other codes to original hex codes that IRC clients use.
+* If you type `%BHello%B World`, the actual text will look like this: **Hello** World
 
 ### What is "Keyboard Mode"?
-Todo
+After a while, some of our users noticed that if you use Normal mode, you can't post URLs that contain codes like %C, because it will replace them too. That's why we enabled a feature called Keyboard Mode.
+
+In Keyboard Mode, you will set a **master key** for your styles. If we set our master key to <kbd>Ctrl+Shift+Z</kbd>, and when we press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>C</kbd>, SWS will add hex code for color.
+
+* Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>C</kbd>, it will add a hex code for color.
+* Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>B</kbd>, it will add a hex code for bold.
+* Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>I</kbd>, it will add a hex code for italic.
+* Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>U</kbd>, it will add a hex code for underline.
+* Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>R</kbd>, it will add a hex code for reset.
 
 ### What is "Markdown Mode"?
-Todo
+Markdown Mode is an extra feature requested by users to imitate Markdown [bold and italic syntax](http://daringfireball.net/projects/markdown/syntax#em).
 
 ### What is "Custom aliases"?
-Todo
+Custom aliases are texts that gets replaced based on your input.
+
+Custom alias syntax is like this: `original text,replaced text` = (text you type) + (comma) + (text you want to show)
+
+Examples:
+```
+:lenny:,( ͡° ͜ʖ ͡°)
+:stare:,ಠ_ಠ
+pls,please
+```
