@@ -24,6 +24,10 @@ In Keyboard Mode, you will set a **master key** for your styles. If we set our m
 * Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>U</kbd>, it will add a hex code for underline.
 * Press <kbd>Ctrl+Shift+Z</kbd> then press <kbd>R</kbd>, it will add a hex code for reset.
 
+![](https://cloud.githubusercontent.com/assets/486818/8635123/416859fc-281e-11e5-9be0-914591b8091e.gif)
+
+**In Firefox GIF you see above, there is a code block for color (\x03), you can't see this in Chrome.**
+
 ### What is "Markdown Mode"?
 Markdown Mode is an extra feature requested by users to imitate Markdown [bold and italic syntax](http://daringfireball.net/projects/markdown/syntax#em).
 
