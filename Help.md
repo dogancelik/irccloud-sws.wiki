@@ -10,8 +10,9 @@ SWS basically has two modes: Normal Mode and Keyboard Mode.
 ### What is "Normal Mode"?
 Normal mode is when you use codes (%C, %B, %I, etc.) to use SWS.
 
-* If you type `%C4Hello %C2World`, SWS will replace %C and other codes to original hex codes that IRC clients use.
-* If you type `%BHello%B World`, the actual text will look like this: **Hello** World
+* If you type `%C4Hello %C2World`, it will output this: ![4hello2world](https://cloud.githubusercontent.com/assets/486818/8659464/c896cd8c-29b3-11e5-82a3-99d7edce3671.png)
+
+* If you type `%BHello%B World`, it will output this: ![bhellobworld](https://cloud.githubusercontent.com/assets/486818/8659488/eef9ff58-29b3-11e5-96f6-23e7fb32f94a.png)
 
 ### What is "Keyboard Mode"?
 After a while, some of our users noticed that if you use Normal mode, you can't post URLs that contain codes like %C, because it will replace them too. That's why we enabled a feature called Keyboard Mode.
