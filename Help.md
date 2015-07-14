@@ -32,6 +32,9 @@ In Keyboard Mode, you will set a **master key** for your styles. If we set our m
 ### What is "Markdown Mode"?
 Markdown Mode is an extra feature requested by users to imitate Markdown [bold and italic syntax](http://daringfireball.net/projects/markdown/syntax#em).
 
+### What is "Special Functions"?
+In version 3.2.0, based on a request (#6), we added a `<rainbow>` tag. Right now SWS only supports `<rainbow>`. In future, we may add new tags for amusement. Old users will not be affected by this optional feature unless you choose to enable it.
+
 ### What is "Custom aliases"?
 Custom aliases are texts that gets replaced based on your input.
 
