@@ -29,6 +29,15 @@ In Keyboard Mode, you will set a **master key** for your styles. If we set our m
 
 **In Firefox GIF you see above, there is a code block for color (\x03), you can't see this in Chrome.**
 
+### What is "Colors Table"?
+You will see a table above your text box when you type %C or press Master key then C when Keyboard Mode is enabled.
+
+Normal mode:
+![colorstable1](https://cloud.githubusercontent.com/assets/486818/8670079/59bfa3f6-2a22-11e5-8cd0-27bb5fd7a3d1.gif)
+
+Keyboard mode:
+![colorstable2](https://cloud.githubusercontent.com/assets/486818/8670082/5d28a1c8-2a22-11e5-839e-a4bb52c2e2d2.gif)
+
 ### What is "Markdown Mode"?
 Markdown Mode is an extra feature requested by users to imitate Markdown [bold and italic syntax](http://daringfireball.net/projects/markdown/syntax#em).
 
