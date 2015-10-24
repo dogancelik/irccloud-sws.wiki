@@ -57,3 +57,41 @@ Examples:
 :stare:,ಠ_ಠ
 pls,please
 ```
+
+### My custom settings have disappeared in new version, what do I do?
+
+This is probably because I messed something up or change setting names in your IRCCloud storage (also known as *localStorage*).
+
+In version `4.0.3`, I changed setting names to these:
+
+| Old name       | New name         |
+|----------------|------------------|
+| swsEnabled     | sws.enabled,     |
+| swsAlias       | sws.alias,       |
+| swsKeyboard    | sws.key.enabled, |
+| swsKeyCtrl     | sws.key.ctrl,    |
+| swsKeyAlt      | sws.key.alt,     |
+| swsKeyShift    | sws.key.shift,   |
+| swsKeyChar     | sws.key.char,    |
+| swsMarkdown    | sws.markdown,    |
+| swsColorsTable | sws.colorsTable  |
+
+If you want to look at your old settings and hopefully if they are not deleted, you can check old settings with the code below:
+
+#### Where do I put this code?
+
+You need to put this code either in Developer Console <kbd>Ctrl+Shift+K</kbd>:
+
+```js
+// In developer console
+localStorage['swsAlias']
+```
+
+This line will show your old *swsAlias* settings.
+
+or Location bar in your browser <kbd>Ctrl+L</kbd>:
+
+```js
+// In location bar in browser
+javascript:prompt(localStorage['swsAlias'])
+```
