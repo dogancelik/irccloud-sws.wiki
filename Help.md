@@ -2,7 +2,12 @@
 SWS is short for Send with Style. It's a userscript for IRCCloud.
 
 ### How do I install SWS?
-[Go to this page](https://github.com/dogancelik/irccloud-sws) and click "Click here to install" to install. You need Greasemonkey if you are using Firefox or Tampermonkey if you are using Chrome or Opera.
+[Click here to install](https://github.com/dogancelik/irccloud-sws/raw/master/build/send_with_style.user.js). You need [Greasemonkey](https://addons.mozilla.org/en-us/firefox/addon/greasemonkey/) if you are using Firefox or [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) if you are using Chrome.
+
+#### Installing on Opera
+1. Install [Download Chrome Extensions](https://addons.opera.com/en/extensions/details/download-chrome-extension-9/)
+2. Install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+3. [Install Send With Style](https://github.com/dogancelik/irccloud-sws/raw/master/build/send_with_style.user.js).
 
 #### Install on IRCCloud Desktop for Mac
 1. Click [here](https://github.com/dogancelik/irccloud-sws/raw/master/build/send_with_style.user.js) to download the file.
